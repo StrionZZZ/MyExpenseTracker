@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F7"
+    android:padding="16dp"
+    tools:context=".TambahEditActivity">
+
+    <TextView
+        android:id="@+id/text_view_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tambah Pengeluaran Baru"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#1C1C1E"
+        android:layout_marginBottom="24dp"/>
+
+    <EditText
+        android:id="@+id/edit_text_nama_transaksi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#1C1C1E"
+        android:hint="Nama Transaksi"
+        android:textColorHint="#6E6E73"
+        android:background="@android:drawable/edit_text"
+        android:inputType="textCapWords"/>
+
+    <EditText
+        android:id="@+id/edit_text_nominal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nominal (Rp)"
+        android:textColor="#1C1C1E"
+        android:textColorHint="#6E6E73"
+        android:background="@android:drawable/edit_text"
+        android:inputType="numberDecimal"/>
+
+    <Spinner
+        android:id="@+id/spinner_kategori"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:minHeight="48dp"
+        android:background="@android:drawable/edit_text"/>
+
+    <EditText
+        android:id="@+id/edit_text_tanggal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Tanggal (DD/MM/YYYY)"
+        android:textColor="#1C1C1E"
+        android:textColorHint="#6E6E73"
+        android:background="@android:drawable/edit_text"
+        android:focusable="false"
+        android:clickable="true"/>
+
+    <Button
+        android:id="@+id/button_simpan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Simpan"
+        android:textColor="@android:color/white"
+        android:backgroundTint="#6C63FF"/>
+</LinearLayout>
